@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Antarctic Scenario Audit: code and research records"
+type: software
+authors:
+  - family-names: Smith
+    given-names: Joshua Blake
+    orcid: "https://orcid.org/0009-0002-2220-1287"
+    affiliation: Independent Researcher
+license: MIT
+repository-code: "https://github.com/joshbla/antarctic-scenario-audit"
+abstract: >-
+  Code, method notes and research records for the preprint "Auditing
+  Future-Supercontinent Scenarios for Antarctica: Kinematic Discrepancies,
+  Conditional Geometry, and Forecast-Validation Limits", submitted to
+  EarthArXiv (not peer reviewed). The preprint audits the Davies et al.
+  (2018, 2020) future-supercontinent scenarios (Pangea Ultima, Novopangea,
+  Aurica, Amasia) for Antarctica against modern GPS, historical plate
+  reconstructions and marine magnetic data. Inputs are fetched and
+  SHA-256-verified from their original archives rather than redistributed.
+keywords:
+  - plate tectonics
+  - future supercontinent
+  - Antarctica
+  - plate kinematics
+  - GPlates
+  - pyGPlates
+  - hindcasting
+  - true polar wander
+  - forecast validation
+  - reproducibility

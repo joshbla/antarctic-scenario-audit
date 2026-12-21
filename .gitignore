@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.local
+.worktrees/
+node_modules/
+data/raw/
+__pycache__/
+.venv/

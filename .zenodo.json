@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "Antarctic Scenario Audit: code and research records",
+  "description": "<p>Code, method notes and research records for the preprint <em>Auditing Future-Supercontinent Scenarios for Antarctica: Kinematic Discrepancies, Conditional Geometry, and Forecast-Validation Limits</em> (submitted to EarthArXiv; not peer reviewed). The audit checks the Davies et al. (2018, 2020) future-supercontinent scenarios (Pangea Ultima, Novopangea, Aurica, Amasia) against modern GPS, historical plate reconstructions and marine magnetic data. Third-party inputs are not redistributed; a fetch command downloads and SHA-256-verifies them from their original archives. Code is MIT-licensed; the paper, figures and documentation are CC BY 4.0, except paper/make_figures.py, which is code under MIT.</p>",
+  "creators": [
+    {
+      "name": "Smith, Joshua Blake",
+      "orcid": "0009-0002-2220-1287",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "plate tectonics",
+    "future supercontinent",
+    "Antarctica",
+    "plate kinematics",
+    "GPlates",
+    "pyGPlates",
+    "hindcasting",
+    "true polar wander",
+    "forecast validation",
+    "reproducibility"
+  ]
+}

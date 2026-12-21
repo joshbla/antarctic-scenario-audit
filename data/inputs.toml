@@ -1,0 +1,578 @@
+# Pinned external inputs for antarctic-drift.
+# Keep SHA-256 digests synchronized with data/SOURCES.md,
+# docs/research/eligibility.md, and docs/research/cessation.md
+# (verified automatically by tests/test_fetch.py).
+
+# --- Direct HTTP files (data/SOURCES.md) ---
+
+[[files]]
+path = "davies-grids.zip"
+url = "https://osf.io/download/k6cbj/"
+sha256 = "222a5bbdc8a73f47d8b5163f8d807bc0c2724af0f586d5b4776cc4b384f019ba"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "mmc1.mp4"
+url = "https://ars.els-cdn.com/content/image/1-s2.0-S0921818118302054-mmc1.mp4"
+sha256 = "b936d37e26fcbd32ee5cfe954dcc8ee115f3997e35306c459135f82a6616a639"
+required = false
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "mmc2.mp4"
+url = "https://ars.els-cdn.com/content/image/1-s2.0-S0921818118302054-mmc2.mp4"
+sha256 = "9717e613817f3993a00ca20d9fe3dfd5f0cd7ddb38f9aea1939b99456a05e2d5"
+required = false
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "mmc3.mp4"
+url = "https://ars.els-cdn.com/content/image/1-s2.0-S0921818118302054-mmc3.mp4"
+sha256 = "00f1ebd543e16bc051a8faecf1561d9737b35b155a2d4144d5f9ff4288b39e9f"
+required = false
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "mmc4.mp4"
+url = "https://ars.els-cdn.com/content/image/1-s2.0-S0921818118302054-mmc4.mp4"
+sha256 = "a6ca1b2a1828da32a90cd89919871ac7886af5e2f8b90e05a643f07b3815ec2f"
+required = false
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "davies-check/ReadMe.txt"
+url = "https://data.mendeley.com/public-files/datasets/342zcbtvw9/files/d8bee235-0db7-47ab-b032-2d7164868f88/file_downloaded"
+sha256 = "bc6f9ace41706dc75eb801a22acd7c05911ae7bddc400de18591da1a122e220e"
+required = true
+retrieval = "manual"
+source_doc = "data/SOURCES.md"
+note = "Mendeley Data v1 (https://doi.org/10.17632/342zcbtvw9.1) returns HTTP 403 to scripted downloads; download manually and preserve line endings."
+
+[[files]]
+path = "davies-check/1_Pangea_Ultima.rot"
+url = "https://data.mendeley.com/public-files/datasets/342zcbtvw9/files/0455c014-afb8-4a49-bb94-6bf1efd91056/file_downloaded"
+sha256 = "2341f9d5010c635c670a7969a2fbc2607b7d2a2c4a510528ce5be2ee4fa14460"
+required = true
+retrieval = "manual"
+source_doc = "data/SOURCES.md"
+note = "Mendeley Data v1 (https://doi.org/10.17632/342zcbtvw9.1) returns HTTP 403 to scripted downloads; download manually and preserve line endings."
+
+[[files]]
+path = "davies-check/2_Novopangea.rot"
+url = "https://data.mendeley.com/public-files/datasets/342zcbtvw9/files/be0cffce-7963-4c29-83d0-2251e1e06932/file_downloaded"
+sha256 = "8cea95e52e76967687a9c6ea16a65d48840bd90ba044dd9e5b7a7d18ac10d0b2"
+required = true
+retrieval = "manual"
+source_doc = "data/SOURCES.md"
+note = "Mendeley Data v1 (https://doi.org/10.17632/342zcbtvw9.1) returns HTTP 403 to scripted downloads; download manually and preserve line endings."
+
+[[files]]
+path = "davies-check/3_Aurica.rot"
+url = "https://data.mendeley.com/public-files/datasets/342zcbtvw9/files/379f9124-a115-4652-b267-741645e805cc/file_downloaded"
+sha256 = "46b1211c9190e938be7e443aa9b14060cdd11bc3642e2d13742a1d14cad446b0"
+required = true
+retrieval = "manual"
+source_doc = "data/SOURCES.md"
+note = "Mendeley Data v1 (https://doi.org/10.17632/342zcbtvw9.1) returns HTTP 403 to scripted downloads; download manually and preserve line endings."
+
+[[files]]
+path = "davies-check/4_Amasia.rot"
+url = "https://data.mendeley.com/public-files/datasets/342zcbtvw9/files/04ffea3e-4e39-4e89-9425-4caada6ca759/file_downloaded"
+sha256 = "206fdfe41d15700db532860e480fa663a32eff350ef9cf03d628e10e4b244a05"
+required = true
+retrieval = "manual"
+source_doc = "data/SOURCES.md"
+note = "Mendeley Data v1 (https://doi.org/10.17632/342zcbtvw9.1) returns HTTP 403 to scripted downloads; download manually and preserve line endings."
+
+[[files]]
+path = "nuvel1.pdf"
+url = "https://sites.northwestern.edu/sethstein/files/2017/05/cpm-2mwlmwm.pdf"
+sha256 = "4f8005c93349777249493ade70e5d737cbf4f87326a21411a53fd602a7942952"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "nuvel1a.pdf"
+url = "https://sites.northwestern.edu/sethstein/files/2017/05/nuvel1a-2kn7rxb.pdf"
+sha256 = "643eff35644bfa6b7198c5dbc562fb0533ac2edef19e027a1531863a7275b156"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "midas.IGS14.txt"
+url = "https://geodesy.unr.edu/velocities/midas.IGS14.txt"
+sha256 = "0e3ac38650780a517b142c07bf21be9cda8c426b37c20940d6db693c7fe9a036"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "pacific.xlsx"
+url = "https://raw.githubusercontent.com/Rice-Tectonics-Group/Quantification-of-PacificPlate-Hotspot-Tracks/07735ea57005f468cb6df88786e629b7216a727c/data/pa_seamount_ages_subareal_included.xlsx"
+sha256 = "27186b36b13f6d4cf7808ad27da038bc4f13a6a0a32892cd12f6b1f5d3db9b0f"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "demets/demets-2021-hal.pdf"
+url = "https://hal.science/hal-03551495v1/file/DeMets_etal_2021_SWIR_GJI.pdf"
+sha256 = "240b07621e27145aad32904daacc16424330c76da38449d7adb93302b735af83"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "swir.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Cande+Patriat_2015_GJI.hellinger.zip"
+sha256 = "4d90cdb21d73d920b61586dc1f3a361dca272c471d0c0155632811285b69930f"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "ggu392.pdf"
+url = "https://insu.hal.science/insu-03580035v1/file/ggu392.pdf"
+sha256 = "90cfaf14728fb18e7e30ba06d7953d422de960a2f17efe6c189eb8006ee127d9"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "whittaker07.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Whittaker++_2007_Science.hellinger.zip"
+sha256 = "c60454434070858ccac14658b7ae07bc954c5edb568559d45541645a24b4f3d3"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "whittaker13.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Whittaker++_2013_G3.hellinger.zip"
+sha256 = "fdc4f617a9e0ad10923945423b4c5ebbbade704ed866ef2bbb1705a4f9de430b"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "goff.pdf"
+url = "https://academiccommons.columbia.edu/doi/10.7916/d8-eejd-0a27/download"
+sha256 = "bf147d4b452a5af3fdb7762d1723ac1e22016ad2c96b10fc12315bda5149e44c"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "downey.pdf"
+url = "https://authors.library.caltech.edu/records/kd6zs-53138/files/Downey2007b.pdf"
+sha256 = "6d13c82d7fd9bc602c5d0bd882285cc77963342c0428e8645a810b5956e4b8c3"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "Table_S1.xlsx"
+url = "https://zenodo.org/records/10727855/files/Table_S1.xlsx?download=1"
+sha256 = "b8c445d21afd4ca3684c6d908aef4721d3ddfba85b5c9fea11cfc724490a783f"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "Table_S2.xlsx"
+url = "https://zenodo.org/records/10727855/files/Table_S2.xlsx?download=1"
+sha256 = "ee9c657935d75e2bf103efe0da313c0704ced346670d04a2aba4b63af6d2b3e9"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "Global_APWP.ipynb"
+url = "https://zenodo.org/records/10727855/files/Global_APWP.ipynb?download=1"
+sha256 = "2380b94a25786d1f0331ae5193d705a78ec24bbd29ac7989b50ed463bcb8d453"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "APWP_functions.py"
+url = "https://zenodo.org/records/10727855/files/APWP_functions.py?download=1"
+sha256 = "4e15010cc8c667868d1e53fb3090fd1747455fda77042027a5571c0a14a7d9cd"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "Euler_poles_plate_circuit.csv"
+url = "https://zenodo.org/records/10727855/files/Euler_poles_plate_circuit.csv?download=1"
+sha256 = "3e5f9687c6c8e55fb05d69e62d7609f5633cc8ffe5966be3651029a8e135ff90"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "granot13.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Granot++_2013_GRL.hellinger.zip"
+sha256 = "7d061cb9a8b4558348697d131a8d5886e8a8c9fe9c89864f2e5ae5fbf1ca0ce5"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "granot18.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Granot+Dyment_2018_NatComms.hellinger.zip"
+sha256 = "157a4817c9670307558cda480b31bfe3075973131da6b58fd3c3bc7a7faf1454"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "granot18.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/IndianOcean/GSFML.Granot+Dyment_2018_NatComms.picks.gmt"
+sha256 = "693334071d471cd423aa2ea57009571e9326648a334631e47263cb55312d3682"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "balleny.png"
+url = "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41467-018-05270-w/MediaObjects/41467_2018_5270_Fig2_HTML.png"
+sha256 = "f03c78e8e25e399cf65b1da12f5f71874ec7eb0e8b69ae4898fc6a6a8a50b25f"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "cande04.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/IndianOcean/GSFML.Cande+Stock_2004_GJI.picks.gmt"
+sha256 = "f447fa4645859863d156d746f9271823cfd9540ed6b1f282d22f5381e68153e2"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "gaina02.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Gaina++_2002_EPSL.hellinger.zip"
+sha256 = "16c267c259b20003b187f3fdd048241a0779b0c14741377ee2147e6dd345bb82"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "atlantic.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/AtlanticOcean/GSFML.AtlanticOcean.picks.gmt"
+sha256 = "ba89f06cc26a321fb927e6e8f7aa0a174c2416aefa2e6a116650009b2cf1e830"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "st86.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/AtlanticOcean/GSFML.Srivastava+Tapscott_1986_GeolNAm.picks.gmt"
+sha256 = "7591a6dab60d7d701b0658fa01f9ad53862071b02bf613fd228ba9a6572dbd02"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "gaina09.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/AtlanticOcean/GSFML.Gaina++_2009_JGeolSoc.picks.gmt"
+sha256 = "d7386eebfbede8c29d0538700d5fb32c9a3e025300549496c7c34ac22b080042"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "hosseinpour.zip"
+url = "https://se.copernicus.org/articles/4/461/2013/se-4-461-2013-supplement.zip"
+sha256 = "d8b5b306824a4fb99d5f9b7f82059e0a0ed3e4bb4402869ffaa588a5b0ea2710"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "SZIdatabase1.zip"
+url = "https://zenodo.org/records/3756716/files/SZIdatabase1.zip?download=1"
+sha256 = "128af3bf5d4a6b4d550171c108d06640ac52f4d5f13686a7f0d1b884ecf80f44"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "muller.rot"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MULLER2016/Global_EarthByte_230-0Ma_GK07_AREPS.rot"
+sha256 = "f9c168d68f181bb2ff6b4ca969629b99108d44b80a5dbe7624c68a61433551a7"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "muller.gpmlz"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MULLER2016/Global_EarthByte_230-0Ma_GK07_AREPS_PlateBoundaries.gpmlz"
+sha256 = "f9285885224e0f6902c8c2e2e22908a90d37d17d61a5312294d28f935307dbe1"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "muller-blocks.gpmlz"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MULLER2016/Global_EarthByte_230-0Ma_GK07_AREPS_Topology_BuildingBlocks.gpmlz"
+sha256 = "0511222b700384969d35676885cad9390993dd1c7a6230d28c67eebdab6f4144"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "PB2002_steps.csv"
+url = "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/original/PB2002_steps.csv"
+sha256 = "840dd47195723826ad5c918925edf66734e5227d776a6f027bcb02d28cb5865a"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "PB2002_boundaries.dig.txt"
+url = "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/original/PB2002_boundaries.dig.txt"
+sha256 = "d75631c5c85a1ccf42ba4714902d9bee973069e162403e3467b5855fb9b3efba"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "PB2002_plates.dig.txt"
+url = "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/original/PB2002_plates.dig.txt"
+sha256 = "ff7e25dbf29658d4330b38e95e876533c5cdfd292ef71fa806e2340edfa3abc0"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "merdith.rot"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MERDITH2021/1000_0_rotfile_Merdith_et_al.rot"
+sha256 = "ffee2bcffb99b5fe8600a8b96635b01a8e8cf243e188b49a9f32cd42134e25da"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "matthews.rot"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MATTHEWS2016_pmag_ref/Matthews_etal_PMAG_PacificCorrected_fixed_crossovers.rot"
+sha256 = "fd28f7f413da390538cc3bb62770328af3ea929123670cac938c20122138f2ed"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "matthews.gpmlz"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MATTHEWS2016_pmag_ref/Matthews_etal_GPC_2016_MesozoicCenozoic_PlateTopologies_PMAG.gpmlz"
+sha256 = "829fe8e52b195dba960e4c2ba85c13002386f5b14dfebe741298ed58464b38be"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+[[files]]
+path = "matthews-static.gpmlz"
+url = "https://raw.githubusercontent.com/GPlates/gplates-web-service/6b50643209b111843875b6d8b6c2adea22d6836a/django/GWS/data/deprecated/MODELS/MATTHEWS2016_pmag_ref/Muller_etal_AREPS_2016_StaticPolygons.gpmlz"
+sha256 = "e5c814c9ef0a6e08f065594cdf542e5cb5c5d56728e154118aee32f9c7cfcd42"
+required = true
+retrieval = "http"
+source_doc = "data/SOURCES.md"
+
+# --- Eligibility screen archives (docs/research/eligibility.md) ---
+
+[[files]]
+path = "GSFML.Muller++_1999_SedBasinWorld.hellinger.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Muller++_1999_SedBasinWorld.hellinger.zip"
+sha256 = "e8fb6f4a24388319e3a5a04b2b289f48286d67a8c28a1d461497b5fafa05bcf6"
+required = true
+retrieval = "http"
+source_doc = "docs/research/eligibility.md"
+
+[[files]]
+path = "GSFML.Cande++_2010_GJI.hellinger.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Cande++_2010_GJI.hellinger.zip"
+sha256 = "f23e274a63b2727f48f26752abeb7409d7e73d320e7870b057dd54fcfba1d46a"
+required = true
+retrieval = "http"
+source_doc = "docs/research/eligibility.md"
+
+[[files]]
+path = "GSFML.Gaina++_1998_JGR.hellinger.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Gaina++_1998_JGR.hellinger.zip"
+sha256 = "517aaeecbd58dc9f12e1245c011253a1cff24a328d8b5dd3e5039a79eb880c56"
+required = true
+retrieval = "http"
+source_doc = "docs/research/eligibility.md"
+
+[[files]]
+path = "GSFML.Gaina++_1999_JGR.hellinger.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Gaina++_1999_JGR.hellinger.zip"
+sha256 = "48365589e45645c42eb3895be9c80e17e5552b9f6f6fd0a3fea2d7bf2f288aa7"
+required = true
+retrieval = "http"
+source_doc = "docs/research/eligibility.md"
+
+[[files]]
+path = "GSFML.Williams++_2011_Tectonics.hellinger.zip"
+url = "https://www.soest.hawaii.edu/PT/GSFML/HELL/DATA/GSFML.Williams++_2011_Tectonics.hellinger.zip"
+sha256 = "75a1477ad317b0d2cf4da050ce1606c1163ad5842f7a5fe7be79c04a43077463"
+required = true
+retrieval = "http"
+source_doc = "docs/research/eligibility.md"
+
+# --- MGDS tar archives (require explicit --accept-mgds-terms) ---
+
+[[mgds_archives]]
+id = "demets-2021"
+mode = "extract"
+target = "demets"
+endpoint = "https://api.marine-geo.org/services/download/download_accept.php"
+data_uids = "2414476,2414477,2414478"
+terms_url = "https://www.marine-geo.org/about/terms_of_use.php"
+dataset_urls = ["https://www.marine-geo.org/tools/datasets/30177"]
+required = true
+source_doc = "data/SOURCES.md"
+
+[[mgds_archives.members]]
+path = "MGDS_Download/PlateReconstructions_DeMets/Nb_An_Data_2021.txt.gz"
+sha256 = "59b31eb12e93efd632153f8996b50757d397bb6735131e17e782ec38fba5ff54"
+
+[[mgds_archives.members]]
+path = "MGDS_Download/PlateReconstructions_DeMets/Lw_An_Data_2021.txt.gz"
+sha256 = "7356330c950f3433d892209efc1f40824b175fe205a8ac41cc56954bec23068f"
+
+[[mgds_archives.members]]
+path = "MGDS_Download/PlateReconstructions_DeMets/Sm_An_Data_2021.txt.gz"
+sha256 = "000ad075812067f0dbe5a2709ea4894e659fc36b331fb6a9595e4990caf6c686"
+
+[[mgds_archives]]
+id = "atlantic-surveys"
+mode = "tar"
+target = "atlantic.tar"
+endpoint = "https://api.marine-geo.org/services/download/download_accept.php"
+data_uids = "1782991,1782992,1782993"
+terms_url = "https://www.marine-geo.org/about/terms_of_use.php"
+dataset_urls = [
+  "https://www.marine-geo.org/tools/datasets/29892",
+  "https://www.marine-geo.org/tools/datasets/29893",
+  "https://www.marine-geo.org/tools/datasets/29894",
+]
+required = true
+source_doc = "data/SOURCES.md"
+
+[[mgds_archives.members]]
+path = "Eu_Na_Data.txt.gz"
+sha256 = "313691de11cc8d1474f78a768698dcd32b511d0402ab1595a2a5edbf3ef69e8f"
+
+[[mgds_archives.members]]
+path = "Nb_Na_Data.txt.gz"
+sha256 = "014b16d9bfbf774dfd61ad34e6e43bd07e90d28975d84e08a7e3a98745c62521"
+
+[[mgds_archives.members]]
+path = "Nb_Sa_Data.txt.gz"
+sha256 = "291321ea05e50ccebf8775bc4d364a871bdbafed366615bfbd9d3518948e5527"
+
+# --- Combined-checksum directory bundles (docs/research/cessation.md) ---
+
+[[bundles]]
+id = "cessation"
+directory = "cessation"
+sha256 = "62195af6e9c3045090848569b39c7e2e63ede32784058127e0e3d70f3d6ffd56"
+required = true
+source_doc = "docs/research/cessation.md"
+
+[[bundles.items]]
+filename = "GSFML.Eagles_2003_EPSL.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Eagles_2003_EPSL.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Larter+Barker_1991_JGR.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Larter+Barker_1991_JGR.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Larter++_2002_JGR.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Larter++_2002_JGR.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Croon++_2008_G3.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Croon++_2008_G3.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Cande++_1995_Science.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Cande++_1995_Science.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Tebbens++_1997_JGR.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Tebbens++_1997_JGR.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Tebbens+Cande_1997_JGR.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Tebbens+Cande_1997_JGR.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Wilder_2003_Thesis.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.Wilder_2003_Thesis.picks.gmt"
+
+[[bundles.items]]
+filename = "readme.Wilder_2003_Thesis.txt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/readme.Wilder_2003_Thesis.txt"
+
+[[bundles.items]]
+filename = "GSFML.DeMets+Traylen_2000_Tectonophys.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/GSFML.DeMets+Traylen_2000_Tectonophys.picks.gmt"
+
+[[bundles.items]]
+filename = "readme.DeMets+Traylen_2000_Tectonophys.txt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/PacificOcean/readme.DeMets+Traylen_2000_Tectonophys.txt"
+
+[[bundles.items]]
+filename = "GSFML.Eagles+Scott_2014_GPC.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/AtlanticOcean/GSFML.Eagles+Scott_2014_GPC.picks.gmt"
+
+[[bundles.items]]
+filename = "readme.Eagles+Scott_2014_GPC.txt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/AtlanticOcean/readme.Eagles+Scott_2014_GPC.txt"
+
+[[bundles.items]]
+filename = "GSFML.Livermore++_2005_EPSL.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/AtlanticOcean/GSFML.Livermore++_2005_EPSL.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Eagles++_2005_JGR.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/Marginal_BackarcBasins/GSFML.Eagles++_2005_JGR.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Barker+Burrell_1977_MarGeol.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/Marginal_BackarcBasins/GSFML.Barker+Burrell_1977_MarGeol.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Barker_1972_EPSL.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/Marginal_BackarcBasins/GSFML.Barker_1972_EPSL.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Fournier++_2010_JGR.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/IndianOcean/GSFML.Fournier++_2010_JGR.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.Merkouriev+DeMets_2006_G3.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/IndianOcean/GSFML.Merkouriev+DeMets_2006_G3.picks.gmt"
+
+[[bundles.items]]
+filename = "GSFML.DeMets++_2005_GJI.picks.gmt"
+url = "https://www.soest.hawaii.edu/PT/GSFML/ML/DATA/IndianOcean/GSFML.DeMets++_2005_GJI.picks.gmt"
+
+[[bundles.items]]
+filename = "eagles03.pdf"
+url = "https://epic.awi.de/id/eprint/9442/1/Eag2003c.pdf"
+
+[[bundles.items]]
+filename = "eagles05.pdf"
+url = "https://epic.awi.de/id/eprint/10701/1/Eag2004a.pdf"
