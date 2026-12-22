@@ -9,10 +9,11 @@ Data lineage note:
   initial relative angular velocity vectors, computed from the SHA-256-verified
   GPlates rotation files in data/raw/davies-check/ via davies.py), with one
   explicitly documented exception:
-  1. Figure 5b's marine holdout screen counts are transcribed from the metadata
-     eligibility audit in docs/research/eligibility.md (Supporting Information
-     Table S5); all paleomagnetic (5a) and transform-compression (5b) counts are
-     computed directly from Table_S2.xlsx and compression.py.
+  1. Figure S2b's (fig5_validation_limits) marine holdout screen counts are
+     transcribed from the metadata eligibility audit in
+     docs/research/eligibility.md (Supporting Information Table S7); all
+     paleomagnetic (S2a) and transform-compression (S2b) counts are computed
+     directly from Table_S2.xlsx and compression.py.
 """
 
 from collections import Counter
@@ -602,14 +603,14 @@ def make_fig4():
     ax2.plot(origins, c10, "o--", color=C_BLUE, lw=1.2, ms=4.5, label="Continue 10 Myr")
     ax2.plot(origins, c20, "s-", color=C_SKY, lw=1.6, ms=5.0, label="Continue 20 Myr")
     ax2.plot(origins, phys, "D-", color=C_ORANGE, lw=1.8, ms=5.0, label="Physical (Δslab)")
-    ax2.annotate("50 Ma alone drives\nthe 50 Myr gain\n(−516 km)",
-                 xy=(50, phys[0]), xytext=(65, 1620),
-                 fontsize=6.8, color="#8A2B00",
+    ax2.annotate("50 Ma alone drives\nthe 50 Myr gain\n(−516 km vs. 20 Myr)",
+                 xy=(50, phys[0]), xytext=(65, 1690),
+                 fontsize=6.4, color="#8A2B00",
                  arrowprops=dict(arrowstyle="->", color=C_ORANGE, lw=0.9),
                  bbox=dict(boxstyle="round,pad=0.22", fc="#FFF3EC", ec=C_ORANGE, lw=0.7))
-    ax2.annotate("90 Ma:\n+270 km worse",
-                 xy=(90, phys[4]), xytext=(73, 940),
-                 fontsize=6.8, color=C_DARK,
+    ax2.annotate("90 Ma:\n+270 km vs. 20 Myr",
+                 xy=(90, phys[4]), xytext=(72, 1140),
+                 fontsize=6.4, color=C_DARK,
                  arrowprops=dict(arrowstyle="->", color=C_DARK, lw=0.8))
     ax2.set_xlabel("Forecast origin age (Ma)")
     ax2.set_ylabel("50 Myr error, AN in AU (km)")
@@ -778,7 +779,7 @@ def make_fig5():
     ax1.set_title("a  Direct paleomagnetic sparsity (Vaes et al., 2023)", loc="left", pad=8)
     ax1.legend(loc="upper right", frameon=True, framealpha=0.94, fontsize=6.1)
 
-    # Panel B: Three clearly separated blocks — marine holdout screen (transcribed from SI Table S4),
+    # Panel B: Three clearly separated blocks — marine holdout screen (transcribed from SI Table S7),
     # transform shortening sensitivity (computed), and parallel 5 Ma trace-matching diagnostic (computed)
     items = [
         # (label, value, denom, color)
@@ -794,7 +795,7 @@ def make_fig5():
         ("Survive ±5 km endpoint & ±0.5 mm/yr", tc["end_5km"], tc["eligible"], C_ORANGE),
         (None, np.nan, np.nan, None),
         ("Matched on both carriers at 5 Ma (≤50 km)", tc["match_2"], tc["eligible"], C_GREEN),
-        ("Survive ±5° strike AND matched both ways", tc["strike5_both_matched"], tc["eligible"], C_GREEN),
+        ("Survive ±5°/±1 mm/yr AND matched both ways", tc["strike5_both_matched"], tc["eligible"], C_GREEN),
     ]
     y = np.arange(len(items))[::-1]
 
@@ -811,7 +812,7 @@ def make_fig5():
 
     ax2.axhline(7.15, color=C_LGRAY, ls="-", lw=0.8)
     ax2.axhline(2.15, color=C_LGRAY, ls="--", lw=0.8)
-    ax2.text(0, 12.6, "10 Myr Marine Holdout Screen (*SI Table S5)", ha="left", va="bottom",
+    ax2.text(0, 12.6, "10 Myr Marine Holdout Screen (*SI Table S7)", ha="left", va="bottom",
              fontsize=7.0, fontweight="bold", color=C_BLUE)
     ax2.text(0, 6.48, "Antarctic Transform Shortening Screen (computed)", ha="left", va="bottom",
              fontsize=7.0, fontweight="bold", color=C_ORANGE)

@@ -4,9 +4,9 @@ Code, method notes and research records behind the preprint
 
 > Joshua Blake Smith. *Auditing Future-Supercontinent Scenarios for Antarctica: Kinematic Discrepancies, Conditional Geometry, and Forecast-Validation Limits.* Preprint submitted to EarthArXiv (not peer reviewed). DOI: *[pending: added once EarthArXiv posts the preprint]*.
 
-The paper checks the four published future-supercontinent scenarios of Davies et al. (2018, 2020) (Pangea Ultima, Novopangea, Aurica and Amasia), which are widely reused as boundary conditions, against modern GPS, historical plate reconstructions and marine magnetic data. Its main results: all four archived scenarios start Australia–Antarctica opening more than 20 mm/yr slower than GPS measures today; the Novopangea and Pangea Ultima maps already disagree by about 1,220 km after 20 million years; Amasia's polar-land lead depends on the spin axis; and the historical record available today gives few independent tests of any long-range forecast. Negative results are reported as such.
+The paper checks the four published future-supercontinent scenarios of Davies et al. (2018, 2020) (Pangea Ultima, Novopangea, Aurica and Amasia), whose geometries were later used in tidal and climate simulations, against modern GPS, historical plate reconstructions and marine magnetic data. Its main results: all four archived scenarios start Australia–Antarctica opening more than 20 mm/yr slower than GPS measures today; the Novopangea and Pangea Ultima maps already disagree by about 1,220 km after 20 million years; Amasia's polar-land lead depends on the spin axis; and the historical record available today gives few independent tests of any long-range forecast. Negative results are reported as such.
 
-The compiled preprint, with its Supporting Information appended, is [`paper/main.pdf`](paper/main.pdf). Each release of this repository is archived on Zenodo (DOI: *[pending: assigned at the first release]*).
+The compiled preprint, with its Supporting Information appended, is [`paper/main.pdf`](paper/main.pdf). Version 1.0.0 of this repository is archived on Zenodo: [10.5281/zenodo.25508678](https://doi.org/10.5281/zenodo.25508678).
 
 ## Quick start
 
@@ -63,7 +63,7 @@ The paper points to `docs/research/clock.md`, `docs/models/clock.md`, `docs/mode
 
 ## How this work was done
 
-The paper's Acknowledgments and Declarations section describes how AI agents were used in this work. Every number in the paper comes from code in this repository run on public data, and the paper's citations were audited against the cited works (`docs/research/citation-audit.md`).
+The paper's Acknowledgments and Declarations section describes how AI tools were used in this work. The paper's own calculations come from code in this repository run on public data, and the paper's citations were audited against the cited works (`docs/research/citation-audit.md`).
 
 ## Licences
 
@@ -82,7 +82,7 @@ The paper's Acknowledgments and Declarations section describes how AI agents wer
 
 ## Citation
 
-Until the preprint has a DOI, please cite this repository. Its citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button) and [`.zenodo.json`](.zenodo.json).
+Until the preprint has a DOI, please cite this repository's [Zenodo archive](https://doi.org/10.5281/zenodo.25508678). Its citation metadata is in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button) and [`.zenodo.json`](.zenodo.json).
 
 ## Findings in more detail
 

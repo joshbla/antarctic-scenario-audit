@@ -9,23 +9,22 @@ EarthArXiv accepts a single PDF, so `main.pdf` contains the manuscript followed 
 ## Contents
 
 - `main.tex` / `main.pdf`: the preprint. It contains:
-  - Key Points, Abstract and Plain Language Summary;
-  - Sections 1–6, with Tables 1–4 and Figures 1–5;
+  - Key Points, Abstract, and Plain Language Summary;
+  - Sections 1–6, with Table 1 and Figures 1–3;
   - Open Research, and Acknowledgments and Declarations;
   - References;
   - the appended Supporting Information.
-- `supporting_information.tex`: the Supporting Information body, included by `main.tex` after the references. It has Texts S1–S4 and Tables S1–S5:
-  - cross-product consistency checks;
-  - rigid-seafloor and turn-rate sensitivity tables;
-  - 20.1 Ma historical-stage alternatives;
-  - precursor screens;
-  - paleomagnetic, TPW and marine archive inventories.
+- `supporting_information.tex`: the Supporting Information body, included by `main.tex` after the references. It has Texts S1–S4, Tables S1–S7, and Figures S1–S2:
+  - cross-product consistency checks and continuous clock-shift sensitivity bounds (Tables S1–S2);
+  - rigid-seafloor, turn-rate, and $+200$\,Myr spin-axis sensitivity tables plus TPW-model look-ahead audit (Tables S3–S5);
+  - negative forecasting attempts: rolling historical benchmark proxy and 11\,Myr SEIR seafloor rewind (Table S6, Figure S1);
+  - precursor screens and paleomagnetic/marine archive validation limits (Table S7, Figure S2).
 
   It doesn't compile on its own.
 - `references.bib`: the bibliography. Entries were checked against Crossref, DataCite, OpenAlex and publisher DOI records. Each citation's support for its claim was then checked against the full text where available, and otherwise against the abstract. The audit is recorded in `docs/research/citation-audit.md`.
 - `make_figures.py`: generates all five figures in `figures/` (vector PDF plus PNG preview) from local `data/raw/` inputs and `src/antarctic_drift/` (including Figure 1a's Davies et al. initial vectors, computed directly from the original GPlates rotation files in `data/raw/davies-check/` via `src/antarctic_drift/davies.py`). One input is transcribed and documented:
-  - the marine holdout counts in Figure 5b, from Supporting Information Table S5 and `docs/research/eligibility.md`.
-- `figures/`: the generated figures (`fig1_gps_clock`, `fig2_maps_overlap`, `fig3_polar_tpw`, `fig4_benchmark_rewind`, `fig5_validation_limits`).
+  - the marine holdout counts in Supporting Information Figure S2b (`fig5_validation_limits`), from Supporting Information Table S7 and `docs/research/eligibility.md`.
+- `figures/`: the generated figures (`fig1_gps_clock`, `fig2_maps_overlap`, `fig3_polar_tpw` for Main Figures 1–3; `fig4_benchmark_rewind`, `fig5_validation_limits` for Supporting Information Figures S1–S2).
 
 ## Build
 

@@ -2,29 +2,36 @@
 \clearpage
 \setcounter{section}{0}
 \setcounter{table}{0}
+\setcounter{figure}{0}
 \renewcommand{\thetable}{S\arabic{table}}
 \renewcommand{\theHtable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
 \renewcommand{\thesection}{Text S\arabic{section}}
 \renewcommand{\theHsection}{S\arabic{section}}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
 
 \begin{center}
 {\Large\bfseries Supporting Information}
 \end{center}
 
 \noindent\textbf{Contents}
-\begin{itemize}
-  \item \textbf{Text S1:} Cross-product consistency checks on $+20$\,Myr tidal grids and supplementary animations (Table~S1).
-  \item \textbf{Text S2:} Geometric rigidity sensitivity, historical turn-rate and calendar sensitivity, and 20.1\,Ma-to-present opening alternatives (Tables~S2--S4).
-  \item \textbf{Text S3:} Global subduction-initiation precursor screens, compressed oceanic structures, extinct ridges, and past ridge-loss cohorts.
-  \item \textbf{Text S4:} Paleomagnetic sparsity and noise simulations, TPW model look-ahead audit, marine holdout archive inventory (Table~S5), and split-survey reversals.
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+  \item \textbf{Text S1:} Cross-product consistency checks and continuous clock-shift sensitivity bounds (Tables~S1--S2).
+  \item \textbf{Text S2:} Rigid-seafloor free-spin sensitivity, historical turn-rate limits, and $+200$\,Myr spin-axis sensitivity (Tables~S3--S5).
+  \item \textbf{Text S3:} Negative forecasting attempts: historical reconstruction benchmark proxy and 11\,Myr Southeast Indian Ridge seafloor rewind (Table~S6, Figure~S1).
+  \item \textbf{Text S4:} Precursor screens and public-archive validation limits (Table~S7, Figure~S2).
 \end{itemize}
 
-\section{Cross-Product Consistency Checks}
+\section{Cross-Product Consistency and Clock-Shift Sensitivity}
 \label{sec:s1}
 
-The \citet{davies2018mendeley} GPlates rotation files, \citet{davies2020osf} quarter-degree tidal bathymetry grids, and \citet{davies2018future} supplementary animations all derive from the same underlying construction; agreement across them therefore constitutes a cross-product consistency check rather than independent evidence.
+\subsection*{S1.1 Cross-Product Consistency on \texorpdfstring{$+20$}{+20}\,Myr Tidal Grids and Animations}
 
-Table~\ref{tab:s1-tidal} summarizes the geometric diagnostics recovered from the four $+20$\,Myr tidal bathymetry grids relative to $t=0$ (initial marker separation $58.16^\circ$ between $80^\circ$S, $90^\circ$E and $25^\circ$S, $135^\circ$E; initial minimum coastline gap $27.83^\circ$). On the two grids where both Australia and Antarctica pass the $1^\circ$ coastline registration criterion (Pangea Ultima and Novopangea), marker separation changes ($+8.61^\circ$ and $-2.36^\circ$) match the $+20$\,Myr (GPlates time 280) rotation-file evaluations ($+8.59^\circ$ and $-2.44^\circ$) within $0.1^\circ$. Australian coastline fits on $+20$\,Myr Amasia and Aurica fail the $1^\circ$ threshold ($7.15^\circ$ and $6.59^\circ$ 90th-percentile mismatch, respectively), so marker separations are omitted for those two grids while the archived rotation files confirm directly that Amasia, Aurica, and Pangea Ultima share identical East Antarctica and Australia rotations across $0$--$25$\,Myr.
+The \citet{davies2018mendeley} GPlates rotation files, \citet{davies2020osf} quarter-degree tidal bathymetry grids, and \citet{davies2018future} supplementary animations all derive from the same underlying construction; agreement across them therefore verifies file interpretation rather than providing independent geophysical evidence. In the \citet{davies2018mendeley} rotation files, present day sits at GPlates time 300 and the next keyframe at time 275 ($+25$\,Myr), with East Antarctica (802) starting at identity and Australia (801) rotated $0.5459^\circ$ about $26.5366^\circ$N, $59.5075^\circ$E relative to anchor 000; each plate's initial angular velocity is the principal rotation vector of $R_{275}R_{300}^{-1}$ divided by $25$\,Myr. On the bathymetry grids, dry landmasses matching East Antarctica ($\sim 12$\,Mkm$^2$) and Australia ($\sim 7.7$\,Mkm$^2$) within $\pm 10\%$ area (excluding $\le 88^\circ$S polar strips) are registered via $2^\circ$ global search plus \texttt{soft\_l1} least squares on boundary-edge midpoints, rejecting fits with bidirectional 90th-percentile mismatch $\ge 1^\circ$ or competing minima within $1^\circ$ separated by $\ge 20^\circ$, and checked by refitting Antarctica's eastern coastline ($0^\circ$--$180^\circ$E) alone.
+
+Table~\ref{tab:s1-tidal} summarizes the geometric diagnostics recovered from the four $+20$\,Myr tidal bathymetry grids relative to $t=0$ (initial marker separation $58.16^\circ$ between $80^\circ$S, $90^\circ$E and $25^\circ$S, $135^\circ$E; initial minimum coastline gap $27.83^\circ$). On the two grids where both Australia and Antarctica pass the $1^\circ$ coastline registration threshold (Pangea Ultima and Novopangea), marker separation changes ($+8.61^\circ$ and $-2.36^\circ$) match the $+20$\,Myr (GPlates time 280) rotation-file evaluations ($+8.59^\circ$ and $-2.44^\circ$) within $0.1^\circ$; three secondary East Antarctic markers ($75^\circ$S at $45^\circ$, $110^\circ$, $135^\circ$E) reproduce the same sign split ($+8.29^\circ$ to $+8.78^\circ$ vs.\ $-3.37^\circ$ to $-1.32^\circ$). Australian coastline fits on $+20$\,Myr Amasia and Aurica fail the $1^\circ$ criterion ($7.15^\circ$ and $6.59^\circ$ 90th-percentile mismatch), so marker separations are omitted for those two grids while the archived rotation files confirm directly that Amasia, Aurica, and Pangea Ultima share identical East Antarctica and Australia rotations across $0$--$25$\,Myr. At $+40$\,Myr, the minimum coastline gap widens to $38.57^\circ$ in Pangea Ultima and narrows to $21.13^\circ$ in Novopangea. Frame inspection of the two Pacific-centered supplementary animations from \citet{davies2018future} (\texttt{mmc2.mp4} and \texttt{mmc3.mp4}, identified as Novopangea and Aurica by geography, duration [28.5\,s vs.\ 36\,s], and manuscript order) likewise shows earlier northward Antarctic motion in Novopangea, though the videos lack a visible geological clock and have irregular early frame timestamps; the archived rotation files establish the calendar directly.
 
 \begin{table}[ht]
 \centering
@@ -45,19 +52,41 @@ Novopangea & 44.4\% & $14.19^\circ$ & $23.78^\circ$ & $-2.36^\circ$ & $-2.45^\ci
 \parbox{\textwidth}{\footnotesize $^{\text{a}}$Area-weighted water fraction on nominal $88^\circ$S--$80.25^\circ$S rows (excluding artificial $2^\circ$ polar strips). $^{\text{b}}$Endpoint great-circle travel of $80^\circ$S, $90^\circ$E in grid coordinates (reaches $72.10^\circ$S, $142.69^\circ$E in Novopangea and $79.57^\circ$S, $105.96^\circ$E in Pangea Ultima). $^{\text{c}}$Australian coastline registration failed ($7.15^\circ$ and $6.59^\circ$ 90th-percentile mismatch vs.\ $0.46^\circ$ in Pangea Ultima and $0.21^\circ$ in Novopangea; Antarctic coast mismatches $0.21^\circ$--$0.60^\circ$ across all four grids).}
 \end{table}
 
-Inspection of the two Pacific-centered supplementary MP4 animations from \citet{davies2018future} (\texttt{mmc2.mp4} and \texttt{mmc3.mp4}, identified as Novopangea and Aurica by geography, duration [28.5\,s vs.\ 36\,s], and manuscript order) also shows earlier northward Antarctic motion in Novopangea (northernmost Antarctic coastline moving from native image row 610 to rows 590 and 568 by decoded frames 10 and 20, versus rows 608 and 604 in Aurica). Because the videos contain no visible geological clock and have irregular early frame timestamps (194 and 244 frames total), the animations cannot calibrate elapsed Myr; the archived rotation files establish the calendar directly.
+\subsection*{S1.2 Continuous Steady-Motion Clock-Shift Bounds}
 
-\section{Geometric Rigidity, Turn-Rate, and Historical-Stage Sensitivity}
+To test whether timing shifts, velocity uncertainty, or composing separate absolute rotations $A(t)$ and $B(t)$ in a mantle frame ($Q(t)=A(t)^{-1}B(t)$) reconcile the $+20$\,Myr grids with steady NUVEL-1A or ITRF2014-PMM motion, analytic directional and quaternion-projection lower bounds were evaluated on $0$--$25$\,Myr at $0.01$\,Myr spacing, subtracting maximum inter-sample travel $(|\boldsymbol{\omega}|+E)\times 0.005$\,Myr (Table~\ref{tab:s2-clock}; method details in \texttt{docs/models/clock.md}). Baseline deterministic sensitivity ranges allow $\pm 3^\circ$ pole variation, $\pm 0.03^\circ$/Myr rate variation (exceeding twice formal NUVEL-1A uncertainties plus dating and rounding error), $1^\circ$/Myr absolute Antarctic spin cap, and $2^\circ$ combined map-rotation error ($1^\circ$ per continent; no assigned coverage probabilities). For Pangea Ultima, the full relative rotation matches steady motion within $2^\circ$ by $+13.5$\,Myr, and its $+20$\,Myr lower bounds vanish if $1^\circ$ of extra map error or a $2^\circ$/Myr Antarctic spin cap is allowed. For Novopangea, the marker already lies $4.28^\circ$ away at $t=0$, and its $+20$\,Myr lower bound stays $>7.7^\circ$ even under a $2^\circ$/Myr spin cap. Delaying Novopangea's turn by 5, 10, or 15\,Myr (continuing ITRF2014-PMM, widening separation by $+3.25^\circ$, $+6.51^\circ$, or $+9.76^\circ$) forces average marker closure of $4.2$, $9.9$, or $27.0$\,cm/yr over the remaining span ($7.6$\,cm/yr even with $2^\circ$ leeway after 10\,Myr).
+
+\begin{table}[ht]
+\centering
+\caption{Continuous steady-motion sensitivity bounds (degrees; $111.195$\,km/$^\circ$) for the East Antarctic marker ($80^\circ$S, $90^\circ$E) in Australian coordinates against the $+20$\,Myr Novopangea and Pangea Ultima tidal maps.}
+\label{tab:s2-clock}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r r r r}
+\toprule
+Map and baseline (full fit) & \shortstack{Marker err.\\($+20$\,Myr)} & \shortstack{Full rot.\ err.\\($+20$\,Myr)} & \shortstack{Bound at\\$+20$\,Myr$^{\text{a}}$} & \shortstack{Continuous\\$+19$--$25$\,Myr} & \shortstack{Continuous\\$0$--$25$\,Myr} \\
+\midrule
+Novopangea, NUVEL-1A & $15.18^\circ$ & $17.96^\circ$ & $\ge 9.98^\circ$ & $\ge 9.63^\circ$ & $\ge 2.28^\circ$ \\
+Novopangea, ITRF2014-PMM & $15.52^\circ$ & $18.28^\circ$ & $\ge 10.28^\circ$ & $\ge 9.92^\circ$ & $\ge 2.28^\circ$ \\
+Pangea Ultima, NUVEL-1A & $4.28^\circ$ & $4.41^\circ$ & $\ge 0.63^\circ$ & $\ge 0.12^\circ$ & $0^\circ$ (fits $+13.41$\,Myr) \\
+Pangea Ultima, ITRF2014-PMM & $4.45^\circ$ & $4.58^\circ$ & $\ge 0.84^\circ$ & $\ge 0.33^\circ$ & $0^\circ$ (fits $+13.21$\,Myr) \\
+\bottomrule
+\end{tabularx}
+\vspace{2pt}
+\parbox{\textwidth}{\footnotesize $^{\text{a}}$Deterministic sensitivity lower bounds ($\pm 3^\circ$ pole, $\pm 0.03^\circ$/Myr rate, $1^\circ$/Myr absolute Antarctic spin, $2^\circ$ combined map error, on a $0.01$\,Myr grid minus maximum $0.005$\,Myr half-step travel; no assigned coverage probability). Unrounded continuous values (approximate), rounded outward above: Novopangea $0$--$25$\,Myr full fit $2.2801^\circ$ (NUVEL-1A) and $2.2800^\circ$ (PMM), eastern refit $2.2715^\circ$ and $2.2714^\circ$ ($\ge 2.27^\circ$); Pangea Ultima $+19$--$25$\,Myr full fit $0.1266^\circ$ (NUVEL-1A) and $0.3320^\circ$ (PMM), eastern refit $0.1460^\circ$ and $0.3514^\circ$.}
+\end{table}
+
+\section{Rigid-Seafloor, Turn-Rate, and \texorpdfstring{$+200$}{+200}\,Myr Spin-Axis Sensitivity}
 \label{sec:s2}
 
 \subsection*{S2.1 Free-Spin Rigid-Seafloor Sensitivity}
 
-Table~\ref{tab:s2-rigidity} reports the all-against-all sensitivity of the $+20$\,Myr Novopangea free-spin position bound ($2.0453^\circ$ or $227.4$\,km on the original 17 comparisons; $2.0457^\circ$ all-against-all) to removing disks in geologically suspect sectors and restricting residual Antarctic spin around the target marker. Releasing either the three West Antarctic disks or the seven southeast Australian disks reduces the unrestricted-spin bound to $0^\circ$ via explicit spins of $+90^\circ$ and $+50^\circ$ (minimum remaining disk clearances $16.06^\circ$ and $3.13^\circ$); these spins establish feasibility only for the retained disk subsets and do not preclude overlap of untested crust. Keeping only the central flanks ($100^\circ$--$145^\circ$E) under $\pm 20^\circ$ spin yields $1.5605^\circ$ ($173.5$\,km; eastern refit $183$\,km), which is eliminated either by a $1.8^\circ$ target shift (clearing by $0.158^\circ$ at $-12^\circ$ spin) or by trimming $90$--$100$\,km from the outer rims of each central disk.
+Under Novopangea's fitted $+20$\,Myr relative rotation (Australia rotating $12.40^\circ$ about $60.2^\circ$N, $283.9^\circ$E in Antarctic coordinates), an inscribed-disk search on a $0.25^\circ$ grid ($64^\circ$--$35^\circ$S, $114^\circ$--$147^\circ$E) inside zero-age \citet{muller2016ocean} polygons identifies coincident open disks centered at $52.00^\circ$S, $137.25^\circ$E (Antarctica) and $48.81^\circ$S, $132.86^\circ$E (Australia), each of radius $176.6$\,km ($1.588^\circ$; eastern refit $181.6$\,km); facing coastal pairs across $114^\circ$--$147^\circ$E shorten by $-374$ to $-130$\,km (median $-351$\,km; 243/243 pairs). Table~\ref{tab:s3-rigidity} reports the all-against-all sensitivity of the $+20$\,Myr Novopangea free-spin position bound ($2.0453^\circ$ or $227.4$\,km on the original 17 comparisons; eastern refit $236.8$\,km; $\ge 40{,}412$\,km$^2$ minimum departure; $2.0457^\circ$ all-against-all; computed on 17 disk pairs inside both the \citealp{muller2016ocean} and \citealp{bird2003pb2002} outlines, which share 263 of 433 zero-age Antarctic vertices within $0.01^\circ$) to removing disks in geologically non-rigid sectors and restricting residual Antarctic spin around the target marker ($80.16^\circ$S, $115.04^\circ$E in Australian coordinates; Pangea Ultima and $t=0$ yield $0$\,km). Dropping either the three West Antarctic disks or the seven southeast Australian disks reduces the unrestricted-spin bound to $0^\circ$ via explicit spins of $+90^\circ$ and $+50^\circ$ (minimum remaining disk clearances $16.06^\circ$ and $3.13^\circ$); these spins establish feasibility only for the retained disk subsets and do not preclude overlap of untested crust. Keeping only the central flanks ($100^\circ$--$145^\circ$E) under $\pm 20^\circ$ spin yields $1.5605^\circ$ ($173.5$\,km; eastern refit $183$\,km), which vanishes under either a $1.8^\circ$ target shift (clearing by $0.158^\circ$ at $-12^\circ$ spin) or $90$--$100$\,km of outer-rim trimming on each central disk.
 
 \begin{table}[ht]
 \centering
 \caption{Sensitivity of the $+20$\,Myr Novopangea rigid-seafloor position bound (minimum miss in degrees for $80^\circ$S, $90^\circ$E in Australian coordinates, full Antarctic fit) to releasing suspect sectors and restricting residual spin.}
-\label{tab:s2-rigidity}
+\label{tab:s3-rigidity}
 \footnotesize
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r r r}
 \toprule
@@ -75,12 +104,12 @@ Central flanks only (disks 2--9 on both plates; $100^\circ$--$145^\circ$E) & $2.
 
 \subsection*{S2.2 Historical Turn-Rate and Calendar-Extension Sensitivity}
 
-Table~\ref{tab:s3-turns} documents how relaxing the $+20$\,Myr Novopangea map calendar changes the post-10\,Myr turn-rate comparison against 21 continental plate pairs ($0$--$100$\,Ma) in \citet{matthews2016global} and \citet{merdith2021extending}. At $+30$\,Myr, comparing against the corresponding 10+20\,Myr historical maximum ($20.67^\circ$, rather than $9.26^\circ$ for 10+10\,Myr) reduces the guaranteed position mismatch after 10\,Myr of geodetic continuation to $0$\,km (zero guaranteed miss, not proof of an exact match), while a separate 15+15\,Myr midpoint test requires at least $274$\,km departure by $+15$\,Myr. Additionally, evaluating the denser \citet{vaes2023apwp} plate circuit (incorporating \citealp{demets2021indiasomalia}) raises the 10+10\,Myr India--Australia peak from $9.262^\circ$ to $10.288^\circ$ (whole-Myr grid), $10.505^\circ$ (direct $42.93$\,Ma source rotation), and $10.950^\circ$ (CK95 timescale adjustment), cutting the $+10$\,Myr free-first-stage departure bound from $225.8$\,km ($222.1$--$224.9$\,km across single-station-deletion GPS baselines) to $156$--$160$\,km ($131$--$135$\,km on CK95). Allowing variable speeds ($0.2$--$1.8\times$ stage mean) between the same dated India--Eurasia rotations ($77.4$--$67.4$--$57.4$\,Ma) yields a $13.74^\circ$ change ($13.75^\circ$ with C30y), exceeding the $13.39^\circ$ threshold that erases the $+10$\,Myr guarantee completely.
+Table~\ref{tab:s4-turns} shows how relaxing the $+20$\,Myr Novopangea map calendar changes the post-10\,Myr turn-rate comparison against 21 continental plate pairs ($0$--$100$\,Ma) in \citet{matthews2016global} and \citet{merdith2021extending} (where the maximum adjacent 10\,Myr change is $9.262^\circ$ for India--Australia at $44$\,Ma, or $9.290^\circ$ at $0.1$\,Myr resolution, vs.\ $18.28^\circ$ required for Novopangea and $4.58^\circ$ for Pangea Ultima). At $+30$\,Myr, comparing against the corresponding 10+20\,Myr historical maximum ($20.67^\circ$) yields zero guaranteed post-10\,Myr mismatch (not proof of an exact match), though a separate 15+15\,Myr midpoint test still requires $\ge 274$\,km departure by $+15$\,Myr. Evaluating the denser \citet{vaes2023apwp} plate circuit \citep{demets2021indiasomalia} raises the 10+10\,Myr India--Australia peak to $10.288^\circ$ (whole-Myr grid), $10.505^\circ$ (direct $42.93$\,Ma source rotation), and $10.950^\circ$ (CK95 timescale), cutting the $+10$\,Myr free-first-stage departure bound from $225.8$\,km ($222.1$--$224.9$\,km across single-station-deletion GPS baselines) to $156$--$160$\,km ($131$--$135$\,km on CK95). Allowing variable speeds ($0.2$--$1.8\times$ stage mean) between the same dated India--Eurasia rotations ($77.4$--$67.4$--$57.4$\,Ma) yields $13.74^\circ$ ($13.75^\circ$ with C30y), exceeding the $13.39^\circ$ cutoff that eliminates the $+10$\,Myr bound completely.
 
 \begin{table}[ht]
 \centering
 \caption{Calendar-extension sensitivity of the Novopangea turn-rate comparison after holding ITRF2014-PMM motion for the first 10\,Myr (including $2^\circ$ combined map allowance in the final column).}
-\label{tab:s3-turns}
+\label{tab:s4-turns}
 \footnotesize
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r r}
 \toprule
@@ -93,56 +122,104 @@ $+30$\,Myr (10+20\,Myr stages) & $23.55^\circ$ & $20.67^\circ$ & $0$\,km guarant
 \end{tabularx}
 \end{table}
 
-\subsection*{S2.3 Historical-Stage Opening Alternatives and Trench Reassignment}
+\subsection*{S2.3 \texorpdfstring{$+200$}{+200}\,Myr Spin-Axis Bounds and TPW-Model Look-Ahead Audit}
 
-Continuing Australia--East Antarctica's $38.1$--$20.1$\,Ma rotation in \citet{matthews2016global} matches $1{,}293$\,km of reconstructed scalar opening over $20.1$--$0$\,Ma within $13$\,km (and beats stationary projections across four surviving Atlantic/Indian ridge pairs). Yet against modern ITRF2014-PMM, allowing arbitrary nonnegative weights on six overlapping pre-20.1\,Ma stages plus 21\,Ma trench pull still leaves $\ge 7.55$\,mm/yr horizontal vector error at $80^\circ$S, $90^\circ$E ($7.90$\,mm/yr against GPS fits; $\ge 3.05$\,mm/yr worst GPS pair error). Using six consecutive rather than overlapping stages reduces the minimum marker error to $3.21$\,mm/yr ($2.25$\,mm/yr worst GPS pair). Table~\ref{tab:s4-slabs} shows how a single look-ahead plate-identity reassignment separating Australia ($4{,}611$\,km trench, $37.39$\,Mkm$^2$) from India and Capricorn ($10{,}520$\,km, $61.84$\,Mkm$^2$ combined at 21\,Ma) reduces the local marker error to $0$\,mm/yr. Across the four surviving ridge pairs (Australia--Antarctica, South America--Nubia, Eurasia--North America, Antarctica--Nubia), blending 25\% trench pull with 75\% prior rotation yields worse mean angular error ($0.123^\circ$/Myr) than simple 75\% shrinkage ($0.108^\circ$/Myr) and alters projected 10\,Myr modern Antarctica--Australia opening by only $31$\,km ($693$ vs.\ $724$\,km).
+Table~\ref{tab:s5-polar} gives the conservative spherical-cap bounds plotted in main-text Figure~3a ($0.25^\circ$ FFT across all pole shifts up to $21^\circ$; Amasia mainland only with $\le 88^\circ$S omitted and cap shrunk $0.50^\circ$, competitors all land with strip filled and cap expanded $0.50^\circ$; the $23^\circ$ witness is a single directional example, not a general reversal). At $+20$ and $+40$\,Myr, Novopangea and Pangea Ultima's marker latitudes ($72.10^\circ$S vs.\ $79.57^\circ$S; $59.09^\circ$S vs.\ $76.21^\circ$S) tie under separate pole shifts of $3.73^\circ$ and $8.56^\circ$ ($9.28^\circ$ and $12.41^\circ$ shared). Published geodynamic TPW reconstructions cannot yet supply a look-ahead-free causal correction at geological forecast origins: \citet{calvelage2025tpw} prescribe surface plate velocities across the forecast interval and rank viscosity profiles against Earth's present-day degree-two geoid (switching between EarthByte and Tomopac subduction histories rotates modeled TPW azimuth by $>70^\circ$); \citet{forte2025tpw} initialize back-and-forth nudging from present-day mantle tomography and gravity (spanning 70--0\,Ma); and \citet{vaes2025tpw} combine APWPs with backward-optimized mantle frames \citep{muller2022mantle} constrained by younger hotspot tracks.
 
 \begin{table}[ht]
 \centering
-\caption{Sensitivity of the 20.1\,Ma-to-present nonnegative-weight directional velocity bound for Australia--East Antarctica to look-ahead trench attribution. Weights are optimized against the modern answer separately for each error column, so each value is a separate best case; no single fitted model attains all three minima in a row simultaneously.}
-\label{tab:s4-slabs}
+\caption{Conservative spherical-cap bounds on dry land area south of $66.5^\circ$S at $+200$\,Myr (million km$^2$, rounded outward) as a function of maximum spin-pole shift relative to the \citet{davies2020tidal} grids (treated as mantle-fixed), plus the $23^\circ$ directional reversal witness.}
+\label{tab:s5-polar}
 \footnotesize
-\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r r}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r r r r}
 \toprule
-Trench map and attribution & Worst GPS pair (mm/yr) & Angular err.\ ($^\circ$/Myr) & Marker err.\ (mm/yr) \\
+$+200$\,Myr scenario & Fixed axis ($0^\circ$) & Up to $10^\circ$ & Up to $20^\circ$ & Up to $21^\circ$ & $23^\circ$ witness$^{\text{a}}$ \\
 \midrule
-21, 22, or 25\,Ma original (combined AU+IN+CAP) & 3.05 & 0.069 & 7.55 \\
-21\,Ma, eastern 4,102\,km only & 0.84 & 0.044 & 0.00 \\
-21\,Ma, 5,537\,km incl.\ divided section & 1.05 & 0.059 & 1.14 \\
-20\,Ma original (look-ahead split) & 0.84 & 0.043 & 0.00 \\
-20\,Ma, recombined with India \& Capricorn & 3.05 & 0.069 & 7.55 \\
+Amasia (Antarctic mainland lower bound) & $\ge 11.16$ & $\ge 7.48$ & $\ge 3.85$ & $\ge 3.55$ & $\le 3.40^{\text{b}}$ \\
+Aurica (all land upper bound) & $\le 0.18$ & $\le 0.51$ & $\le 2.95$ & $\le 3.30$ & $\ge 3.52^{\text{b}}$ \\
+Pangea Ultima (all land upper bound) & $\le 1.12$ & $\le 2.52$ & $\le 2.60$ & $\le 2.68$ & $\le 0.01$ \\
+Novopangea (all land upper bound) & $\le 0.18$ & $\le 0.18$ & $\le 0.26$ & $\le 0.31$ & $0.00$ \\
 \bottomrule
 \end{tabularx}
+\vspace{2pt}
+\parbox{\textwidth}{\footnotesize $^{\text{a}}$Single shared south spin pole at grid coordinates $67^\circ$S, $255^\circ$E. $^{\text{b}}$For the reversal witness, total dry land is compared on both maps with the artificial $\le 88^\circ$S strip assigned conservatively against reversal (filled for Amasia, omitted for Aurica; unrounded values $3.3999$ vs.\ $3.5287$\,Mkm$^2$).}
 \end{table}
 
-\section{Subduction-Initiation Precursor Screens}
+\section{Negative Forecasting Attempts: Historical Benchmark and 11\,Myr Seafloor Rewind}
 \label{sec:s3}
 
-\paragraph{Antarctic transform compression.}
-Across 143 eligible \citet{bird2003pb2002} oceanic transform runs touching Antarctica (excluding one Juan Fernandez run lacking a 10\,Ma rotation in \citealp{muller2016ocean}), 9 runs nominally reach $\ge 5$\,mm/yr shortening over 5\,Myr (unchanged under great-circle smoothing). Applying $\pm 2^\circ$, $\pm 5^\circ$, or $\pm 10^\circ$ strike rotation plus $\pm 1$\,mm/yr velocity error leaves 3, 2, and 0 runs strictly $\ge 5$\,mm/yr; applying $\pm 5$\,km endpoint and $\pm 0.5$\,mm/yr velocity error leaves 0 of 9. The two runs surviving $\pm 5^\circ$ (starting at PB2002 steps 1271 on the Pacific boundary and 5237 on the Sandwich boundary) fail two-way matching to reconstructed 5\,Ma traces within 50\,km. Among all 143 runs at 50\,km tolerance, 79 match neither carrier plate, 34 match one, and 30 match both (19 Somalia, 6 South America, 2 Africa, 2 Scotia, 1 Pacific). Named sector checks over 1/5/10\,Myr yield $-2.77$/$-2.77$/$-2.77$\,mm/yr at Andrew Bain, $3.47$/$3.47$/$5.06$\,mm/yr at Shackleton (classified oceanic convergent in PB2002), $21.97$/$20.53$/$15.69$\,mm/yr at Hjort, and $16.60$/$15.85$/$14.47$\,mm/yr at Puysegur.
+\subsection*{S3.1 Rolling Historical Reconstruction Benchmark Proxy}
 
-\paragraph{Trench proximity and SZI catalogue disagreement.}
-In \citet{crameri2020szi} v1.0.0 ($N=13$ self-sustained events since $\sim 105$\,Ma; 6 in the West Pacific; 9 polarity reversals or renewals; zero in divergent settings), all 13 occur within $1{,}500$\,km of active subduction (8 within $500$\,km). Crameri et al.\ explicitly classify Puysegur as a non-SZI event (\texttt{UnclearSZIevents.pdf}), whereas \citet{lallemand2021szi} ($N=70$ Cenozoic sites; 41 never self-sustained, including 6/6 Atlantic sites) classify Puysegur as \texttt{achieved} ($\sim 15$\,Ma, $\sim 200$\,km slab) and \citet{shuck2022puysegur} document incipient subduction there. Evaluating the $1{,}500$\,km criterion 10\,Myr before onset on nine modeled events in \citet{muller2016ocean} covers $91.9\%$--$100.0\%$ of global transform-labeled length ($32.5\%$--$37.9\%$ of ridges; $42.5\%$--$54.1\%$ of motion-selected strike-slip length) and matches only Izu--Bonin--Mariana ($1{,}478$\,km via Pacific transport) and Aleutian ($872$\,km via Pacific transport) within $250$\,km under a single parent-plate choice (none under both).
-
-\paragraph{Oceanic thrust thresholds, extinct ridges, and past ridge-loss cohorts.}
-Auditing compressed Atlantic and Indian oceanic structures—Gorringe Bank (at least $20$\,km of shortening on a flat-ramp-flat thrust, against earlier estimates of $20$--$50$\,km; \citealp{jimenezmunt2010gorringe}), Tiburon Rise and Barracuda Ridge (confounded by trench flexure and uncertain convergence; \citealp{patriat2011barracuda,pichot2012tiburon}), and Central Indian Ocean faulting ($11$--$27$\,km shortening, \citealp{vanorman1995indian}; see also \citealp{krishna2009indian})—found no clean empirical test of whether the $\sim 100$\,km partitioned-underthrusting threshold of \citet{meckel2005macquarie} is necessary or sufficient. Screening extinct ridges near Antarctica (Phoenix, \citealp{eagles2004phoenix}; West Scotia, \citealp{eagles2005westscotia}) revealed outcome selection, joint multi-age fits incorporating younger constraints and smoothness criteria, missing cruise IDs in GSFML pick tables, and uncertain non-magnetic cessation dates. Finally, in \citet{matthews2016global} ($80$--$20$\,Ma), 6 of 8 continental pairs losing a shared ridge label within 20\,Myr still opened $>50$\,km in each 10\,Myr half (and 3 opened $>50$\,km over a full 10\,Myr starting with the label already gone), showing that ridge-label disappearance does not imply convergence.
-
-\section{Paleomagnetic, TPW-Model, and Marine Archive Inventory}
-\label{sec:s4}
-
-\paragraph{Paleomagnetic binning, pooling reversal, and noise simulations.}
-Quality filtering of \citet[Table~S2]{vaes2023apwp} (\texttt{excl == 0}, \texttt{Deenen != False}, $\max-\min \le 20$\,Myr) retains 350 rows globally: 259 strictly contained inside 20\,Myr bins $[t,t+20)$ ($t=0,20,\dots,300$\,Ma: counts 84, 24, 15, 25, 15, 12, 17, 5, 4, 8, 6, 4, 18, 7, 14, 1) and 91 straddling bin edges. On East Antarctica (plate 802), 4 of 7 rows fall strictly inside bins (three at 0--3\,Ma; one at 24--30\,Ma on Kerguelen) and all 3 older rows straddle the 180\,Ma edge (Kirkpatrick basalts and Ferrar dolerites, 179.5--182.5, 179.5--182.5, and 179.0--187.0\,Ma). On that sole $>100$\,Ma cluster, a 40\,Myr hindcast issued at 220\,Ma favors 20\,Myr velocity damping ($3.03^\circ$) over persistence ($4.67^\circ$) only after pooling the three studies; scoring studies individually reverses the winner to persistence ($7.67^\circ$ vs.\ $10.14^\circ$ across all three circuits), while transferring 14 other-plate studies shifts the target $7.62^\circ$ northward in Vaes ($6.20^\circ$ in Matthews/Merdith). Across 146 transferred poles ($>100$\,Ma), 4,000-draw Monte Carlo simulations show that adding a $5^\circ$ bin-wide correlated error allows 20\,Myr damping to beat noise-shrunk constant velocity in $73\%$--$74\%$ of steady-motion histories. Checking single-plate velocity triples globally without circuit transfer leaves only Eurasia (two 20\,Myr target bins, one with $\ge 2$ studies per bin).
-
-\paragraph{Geodynamic TPW model look-ahead audit.}
-Published TPW reconstructions cannot yet supply a look-ahead-free causal correction at geological forecast origins: \citet{calvelage2025tpw} prescribe surface plate velocities across the forecast interval and evaluate viscosity profiles against Earth's present-day degree-two geoid (switching between EarthByte and Tomopac subduction histories rotates modeled TPW azimuth by $>70^\circ$); \citet{forte2025tpw} initialize back-and-forth nudging from present-day mantle tomography and gravity (spanning 70--0\,Ma); and \citet{vaes2025tpw} combine APWPs with backward-optimized mantle frames \citep{muller2022mantle} constrained by younger hotspot tracks.
-
-\paragraph{Marine holdout archive inventory and split-survey reversal.}
-Table~\ref{tab:s5-marine} lists all 13 marine Hellinger/MGDS archive groups screened for causal 10\,Myr triples (chron fits $a>b>c$ with prior stage $a\to b \ge 2$\,Myr and lead $b\to c \in [8,12]$\,Myr). Nine groups have qualifying triples, at most 4 share no plate with one another, and only one (Australia--Lord Howe Rise, \citealp{gaina1998tasman}) remains unexcluded after project exposure—contributing a single correlated window (74.3--57.1\,Ma) ending $\sim 5$\,Myr before Tasman Sea extinction with 60/66 C26o picks sharing C31y cruises and reused \texttt{geosat} tags across C29y--C33y. Three additional Atlantic MGDS catalogues (\citealp{demets2015northatlantic,demets2019southatlantic}; DOIs \texttt{10.26022/IEDA/329892}--\texttt{329894}) are already exposed through the \citet{vaes2023apwp} plate circuit.
+Five forecasters were scored on great-circle position error (km) across seven continental plates in \citet{muller2016ocean} at 10\,Myr-spaced origins from $100$\,Ma to leads of $+10$, $+20$, and $+50$\,Myr: holding position fixed, continuing the prior 10\,Myr or 20\,Myr rotation, a statistical shrinkage rule ($\alpha\boldsymbol{\omega}$, $\alpha\in[0,1]$), and a physical rule adding the prior 10\,Myr change in resolved lower-plate trench torque per unit area ($a\boldsymbol{\omega}+b\Delta\mathbf{s}$, $a,b\in[0,1]$). Parameters were fit using strictly chronological training windows ending at or before each forecast origin, with Antarctic pairs excluded from training. Because global reconstructions can interpolate across forecast dates, incorporate younger geological observations, share plate boundaries and rotation circuits across non-Antarctic pairs, and were exposed during project development, all scores are treated strictly as \textit{development proxies}. Prespecified decision criteria (\texttt{docs/models/benchmark.md}) required a candidate to beat both 10\,Myr and 20\,Myr continuation on overall and East Antarctica--Australia mean error, achieve $\ge 5\%$ error reduction over 10\,Myr continuation on both primary scores, survive marker swaps, scoring-circuit replacement \citep{vaes2023apwp}, and single-origin deletion, and (for the physical rule) beat statistical shrinkage even when trench maps shift 1\,Myr earlier.
 
 \begin{table}[ht]
 \centering
-\caption{Eligibility screen of 13 marine Hellinger/MGDS archive groups for causal 10\,Myr forecast triples (transcribed from \texttt{docs/research/eligibility.md}; source of Figure~5b marine counts).}
-\label{tab:s5-marine}
+\caption{Mean position errors (km) in the rolling historical reconstruction benchmark proxy (100--0\,Ma, \citealp{muller2016ocean}; chronological training windows with Antarctic pairs excluded) across all directed continental pairs and for East Antarctica ($80^\circ$S, $90^\circ$E) in Australian coordinates.}
+\label{tab:s6-benchmark}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X r r r r r r r}
+\toprule
+Sample & Lead (Myr) & Cases & Fixed & Cont.\ 10 & Cont.\ 20 & Stat. & Phys.\ ($\Delta$slab) \\
+\midrule
+All directions (7 plates) & 10 & 384 & 423 & 150 & 175 & 149 & 152 \\
+All directions (7 plates) & 20 & 342 & 848 & 393 & 428 & 379 & 387 \\
+All directions (7 plates) & 50 & 252 & 2,110 & 1,411 & 1,430 & 1,335 & 1,293 \\
+\addlinespace
+East Antarctica in Australia & 10 & 10 & 324 & 109 & 133 & 116 & 119 \\
+East Antarctica in Australia & 20 & 9 & 624 & 280 & 340 & 310 & 310 \\
+East Antarctica in Australia & 50 & 6 & 1,382 & 1,115 & 1,045 & 1,128 & 1,012 \\
+\bottomrule
+\end{tabularx}
+\vspace{2pt}
+\parbox{\textwidth}{\footnotesize For 10\,Myr continuation, all-direction median / 90th-percentile errors are $94$/$381$\,km ($+10$\,Myr), $246$/$951$\,km ($+20$\,Myr), and $1{,}028$/$3{,}177$\,km ($+50$\,Myr). Scores are development proxies on an exposed reconstruction with shared plate circuits and overlapping windows (adjacent 50\,Myr windows overlap by 40\,Myr).}
+\end{table}
+
+As shown in Table~\ref{tab:s6-benchmark} and Figure~\ref{fig:s1-benchmark-rewind}a--b, continuing 10\,Myr motion beats holding position fixed at every lead, but neither learned model passes the prespecified criteria. At $+10$ and $+20$\,Myr, both learned models underperform 10\,Myr continuation on East Antarctica--Australia ($116$--$119$ vs.\ $109$\,km; $310$ vs.\ $280$\,km) and fall short of the 5\% threshold on overall error ($<4\%$ gain). At $+50$\,Myr, the physical model achieves the lowest nominal mean error ($1{,}293$ vs.\ $1{,}411$\,km overall, $8.4\%$ below 10\,Myr continuation; $1{,}012$\,km on East Antarctica--Australia, which is $3.2\%$ below the stronger 20\,Myr continuation baseline of $1{,}045$\,km and $9.2\%$ below 10\,Myr continuation at $1{,}115$\,km). Relative to 20\,Myr continuation, that mean edge initially persists under marker swaps ($1{,}017$ vs.\ $1{,}046$\,km), circuit replacement with \citet{vaes2023apwp} ($992$ vs.\ $1{,}020$\,km), and shifting torque maps 1\,Myr earlier ($986$ vs.\ $1{,}045$\,km). However, single-origin deletion breaks the result completely: relative to 20\,Myr continuation, the physical rule cuts error by $516$\,km at the $50$\,Ma origin ($2{,}507\to 1{,}991$\,km; $-453$\,km vs.\ 10\,Myr continuation at $2{,}444$\,km) while adding $270$\,km at $90$\,Ma ($86\to 356$\,km; $0$\,km change vs.\ 10\,Myr continuation). Deleting the $50$\,Ma origin leaves the physical model $64$\,km worse than 20\,Myr continuation on East Antarctica--Australia ($816$ vs.\ $752$\,km; and only $33$\,km or $3.9\%$ below 10\,Myr continuation at $849$\,km, short of the 5\% criterion) and removes its overall seven-plate edge over statistical shrinkage. Missing plate areas (India at 30, 40, and 140--190\,Ma; South America at 150--190\,Ma; Antarctica at 170--190\,Ma) and up to $19{,}495$\,km of unassigned boundary lengths ($29{,}846$\,km on shifted maps) further confound torque attribution.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_benchmark_rewind.pdf}
+\caption{\textbf{Historical benchmark proxy and 11\,Myr SEIR seafloor rewind.} (a)~Mean position errors for East Antarctica ($80^\circ$S, $90^\circ$E) in Australian coordinates across five forecasters in the \citet{muller2016ocean} benchmark proxy (Table~\ref{tab:s6-benchmark}). (b)~Per-origin 50\,Myr errors showing that, relative to 20\,Myr continuation (the stronger continuation baseline at $+50$\,Myr), the physical slab-pull rule's entire mean gain comes from the $50$\,Ma origin ($-516$\,km) while worsening $90$\,Ma ($+270$\,km). (c)~Bracketed two-flank magnetic rewind of 12 geodetic spins onto \citet{cande2004australia} picks across four chrons (orange circles: 100\,km gap; purple squares: 50\,km gap where $\ge 3$ qualifying 600\,km bands exist; C6o fails coverage at 50\,km). At C5o ($\sim 10.9$\,Ma), the $-42.8$/$-45.2$\,km overshoot lies outside 601 pure gap-shift simulations (dark blue band: $-0.2$ to $+0.2$\,km) and 2,196 steady-motion stress simulations (light blue band: $-10.0$ to $+15.2$\,km), but dropping the $115^\circ$--$132^\circ$E corridor collapses 50\,km overlap from $586$ to $27$\,km.}
+\label{fig:s1-benchmark-rewind}
+\end{figure}
+
+\subsection*{S3.2 Direct 11\,Myr Seafloor Rewind and Single-Corridor Replication Caveat}
+
+To test steady past motion directly against raw marine picks without a global reconstruction (testing persistence, not a competing forecast), 12 geodetic Australia--Antarctica spins (ITRF2014-PMM, full 10-station GPS least-squares fit, and ten single-station-deletion fits) were rewound onto \citet{cande2004australia} SEIR reversal picks, scoring only locations bracketed by picks on both conjugate flanks within 100\,km or 50\,km along-strike gap cutoffs (Figure~\ref{fig:s1-benchmark-rewind}c).
+
+At C2Ay ($\sim 2.6$\,Ma) and C3Ay ($\sim 6.0$\,Ma), median regional residuals across 600\,km bands are modest ($-6.4$ and $-7.1$\,km at 100\,km gap; $-4.4$ and $-4.0$\,km at 50\,km gap). At C5o ($\sim 10.9$\,Ma; 63 AU and 63 AN picks), rewinding modern motion overshoots the conjugate stripe by $-42.8$\,km at 100\,km gap ($1{,}254$\,km overlap, 6 qualifying bands spanning $-49.2$ to $-33.9$\,km) and $-45.2$\,km at 50\,km gap ($586$\,km overlap, 3 bands; full sensitivity range $-52.9$ to $-33.7$\,km). At C6o ($\sim 20.1$\,Ma), the 100\,km residual reaches $-130.6$\,km ($789$\,km overlap), but the 50\,km test fails the three-band coverage criterion ($69$\,km overlap, 0--1 bands). Sampling a modern SEIR trace \citep{bird2003pb2002} at the observed gaps under steady opening yields $-0.2$ to $+0.2$\,km at C5o (601 along-strike shifts), and 2,196 stress simulations adding curvature perturbations, $\pm 5$\,km pick jitter, outward displacement, timescale spread, and spin uncertainty span $-10.0$ to $+15.2$\,km (0 of 2,196 pass the $-20$\,km regional overshoot criterion, vs.\ 1,465 of 2,928 at C6o where the file age and GTS2020 differ by $0.596$\,Myr). Summed along-flow trace variation resists simple unmapped offsets under $\pm 5$\,km error ($2{,}054$ vs.\ $\le 1{,}801$ modern), though $\pm 10$\,km error renders that check inconclusive ($1{,}652$).
+
+Querying NOAA NCEI Trackline Geophysical Data metadata (\texttt{MapServer} layers 3 and 10) reveals strong coordinate coincidence in the $115^\circ$--$132^\circ$E sector: 61 of 65 C5o picks (31/35 Australian, median distance $1.44$\,km; 30/30 Antarctic, median $0.41$\,km) lie within 5\,km of 1978 U.S.\ Naval Research Laboratory \textit{Investigator~1} aeromagnetic lines (\texttt{NRL-SOUTH-PACIFIC\_1978A/B}), falling to 11 of 65 under a $0.15^\circ$ longitude shift in either direction (because cruise identifiers are absent from Cande \& Stock's GSFML pick table, coordinate coincidence suggests shared lines without confirming acquisition identity). Removing the $115^\circ$--$132^\circ$E corridor (or just picks within 5\,km) collapses 50\,km overlap at C5o from $586$\,km to $27$\,km (zero qualifying bands), and searching NCEI ($80^\circ$--$141^\circ$E, $35^\circ$--$58^\circ$S: 67 marine magnetic and 13 aeromagnetic records) and GSFML metadata found no two-flank survey from 2004 or later spanning both conjugate C5o flanks there (the sole NCEI cruise from 2004 or later, \texttt{NBP0406}, stops north of $48.5^\circ$S). The C5o overshoot therefore challenges steady motion over the past 11\,Myr conditionally but lacks independent replication and implies no future deadline.
+
+\section{Precursor Screens and Public-Archive Validation Limits}
+\label{sec:s4}
+
+\subsection*{S4.1 Antarctic Transform Compression and Trench-Proximity Screens}
+
+Projecting 1, 5, and 10\,Myr \citet{muller2016ocean} velocities onto 143 eligible \citet{bird2003pb2002} oceanic transform runs touching Antarctica (excluding one Juan Fernandez run lacking a 10\,Ma rotation) separates converging Australia--Pacific controls (Hjort $21.97$/$20.53$/$15.69$\,mm/yr, Puysegur $16.60$/$15.85$/$14.47$\,mm/yr) from divergent Andrew Bain ($-2.77$\,mm/yr; Shackleton, classified oceanic convergent in PB2002, yields $3.47$/$3.47$/$5.06$\,mm/yr). Around Antarctica, 9 runs nominally reach $\ge 5$\,mm/yr shortening over 5\,Myr (unchanged under great-circle smoothing), but applying $\pm 2^\circ$, $\pm 5^\circ$, or $\pm 10^\circ$ strike rotation plus $\pm 1$\,mm/yr velocity error leaves 3, 2, and 0 runs strictly $\ge 5$\,mm/yr, and $\pm 5$\,km endpoint plus $\pm 0.5$\,mm/yr velocity error leaves 0 of 9 (Figure~\ref{fig:s2-validation-limits}b). Switching a single flagged Australia--Antarctica run (run 953) from Bird's trace to Müller's present boundary drops its rate from $8.11$ to $0.59$\,mm/yr. In a parallel 5\,Ma trace-matching diagnostic at 50\,km tolerance, 79 of 143 runs match neither carrier plate, 34 match one, and 30 match both (19 Somalia, 6 South America, 2 Africa, 2 Scotia, 1 Pacific)---with 0 of the 2 runs surviving $\pm 5^\circ$ strike and $\pm 1$\,mm/yr velocity error (PB2002 steps 1271 on Pacific and 5237 on Sandwich) matched both ways.
+
+In \citet{crameri2020szi} SZI database v1.0.0 ($N=13$ self-sustained events since $\sim 105$\,Ma; 6 in the West Pacific; 9 polarity reversals or renewals; zero in divergent settings), all 13 occur within $1{,}500$\,km of active subduction (8 within $500$\,km). Crameri et al.\ explicitly classify Puysegur as a non-SZI event (\texttt{UnclearSZIevents.pdf}), whereas \citet{lallemand2021szi} ($N=70$ Cenozoic sites; 41 never self-sustained, including 6/6 Atlantic sites) classify Puysegur as \texttt{achieved} ($\sim 15$\,Ma, $\sim 200$\,km slab) and \citet{shuck2022puysegur} document incipient subduction there. Testing $1{,}500$\,km proximity 10\,Myr before onset across the nine modeled events from the 13-event catalogue in \citet{muller2016ocean} flags $91.9\%$--$100.0\%$ of global transform-labeled length ($32.5\%$--$37.9\%$ of ridges; $42.5\%$--$54.1\%$ of motion-selected strike-slip length) and matches only Izu--Bonin--Mariana ($1{,}478$\,km) and Aleutian ($872$\,km) within $250$\,km under one parent-plate choice (none under both). Around Antarctica today, $90.3\%$ of transform-labeled length already sits within $1{,}500$\,km of a model trench while the $8{,}878$\,km Australia--Antarctica boundary lies outside unless unclassified Australia--Pacific segments near Puysegur are counted as trench ($4.2\%$--$21.4\%$). Additional exploratory screens of compressed oceanic structures, extinct Antarctic ridges, and past ridge-loss cohorts are archived in the project repository (\texttt{docs/research/}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_validation_limits.pdf}
+\caption{\textbf{Validation bottlenecks in the screened paleomagnetic, marine, and transform-fault collections.} (a)~Quality-filtered paleomagnetic rows in \citet[Table~S2]{vaes2023apwp} separated into records strictly within $[t, t+20)$\,Ma bins ($n=259$ globally; $n=4$ on East Antarctica, plate 802) and records straddling a 20\,Myr bin boundary, plotted by midpoint bin (hatched; $n=91$ globally; $n=3$ on East Antarctica, comprising all three 179--187\,Ma Ferrar/Kirkpatrick rows). (b)~Three separate screens: top, 10\,Myr causal marine holdout attrition across 13 GSFML/MGDS groups ($^{*}$transcribed from Table~\ref{tab:s7-marine} / \texttt{docs/research/eligibility.md}); middle, Antarctic transform shortening sensitivity across 143 eligible \citet{bird2003pb2002} runs computed directly from \texttt{compression.py}; bottom, parallel diagnostic of 5\,Ma trace-matching coverage showing that neither of the two alerts surviving $\pm 5^\circ$ strike and $\pm 1$\,mm/yr velocity error matches on both carrier plates at 5\,Ma.}
+\label{fig:s2-validation-limits}
+\end{figure}
+
+\subsection*{S4.2 Paleomagnetic Sparsity, Pooling Reversal, and Noise Degeneracy}
+
+Quality filtering of \citet[Table~S2]{vaes2023apwp} (\texttt{excl == 0}, \texttt{Deenen != False}, $\max-\min \le 20$\,Myr) retains 350 rows globally across 0--320\,Ma: 259 strictly inside 20\,Myr bins $[t,t+20)$ and 91 straddling bin edges (Figure~\ref{fig:s2-validation-limits}a). Centered 20\,Myr running-mean APWPs also import younger observations across forecast origins. On East Antarctica (plate 802), only 7 rows survive: 4 strictly inside bins (three at 0--3\,Ma; one at 24--30\,Ma on Kerguelen) and 3 older rows all straddling the 180\,Ma bin edge (Kirkpatrick basalts and Ferrar dolerites: 179.5--182.5, 179.5--182.5, and 179.0--187.0\,Ma). On that sole $>100$\,Ma cluster, a 40\,Myr hindcast issued at 220\,Ma favors 20\,Myr velocity damping ($3.03^\circ$) over persistence ($4.67^\circ$) only after pooling the three studies; scoring studies individually reverses the winner to persistence ($7.67^\circ$ vs.\ $10.14^\circ$ across all three circuits), while transferring 14 other-plate studies shifts the target $7.62^\circ$ northward in Vaes ($6.20^\circ$ in Matthews/Merdith). Across 146 transferred poles ($>100$\,Ma), 4,000-draw Monte Carlo simulations show that a $5^\circ$ bin-wide correlated error allows 20\,Myr damping to beat noise-shrunk constant velocity in $73\%$--$74\%$ of \textit{steady-motion} histories. Checking single-plate velocity triples globally without circuit transfer leaves only Eurasia (two 20\,Myr target bins, one with $\ge 2$ studies per bin).
+
+\subsection*{S4.3 Marine Holdout Inventory, Leakage, Split-Survey Reversals, and Survival Bias}
+
+Table~\ref{tab:s7-marine} lists all 13 marine Hellinger/MGDS archive groups \citep{seton2014gsfml} screened for causal 10\,Myr triples (chron fits $a>b>c$ with prior stage $a\to b \ge 2$\,Myr and lead $b\to c \in [8,12]$\,Myr). Nine groups have qualifying triples, at most 4 share no plate with one another, and only one (Australia--Lord Howe Rise, \citealp{gaina1998tasman}) remains unexcluded after project exposure---contributing a single correlated window (74.3--57.1\,Ma) ending $\sim 5$\,Myr before Tasman Sea extinction with 60/66 C26o picks sharing C31y cruises and reused \texttt{geosat} tags across C29y--C33y. Three additional Atlantic MGDS catalogues (\citealp{demets2015northatlantic,demets2019southatlantic}; DOIs \texttt{10.26022/IEDA/329892}--\texttt{329894}) are already exposed via the \citet{vaes2023apwp} plate circuit.
+
+\begin{table}[ht]
+\centering
+\caption{Eligibility screen of 13 marine Hellinger/MGDS archive groups for causal 10\,Myr forecast triples (transcribed from \texttt{docs/research/eligibility.md}; source of Figure~\ref{fig:s2-validation-limits}b marine counts).}
+\label{tab:s7-marine}
 \scriptsize
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X l r r r >{\raggedright\arraybackslash}p{4.3cm}}
@@ -166,5 +243,4 @@ SAM--AFR & \citet{muller1999caribbean} & 13 & 21--30 & 2--3 & Excluded: exposed;
 \end{tabularx}
 \end{table}
 
-Finally, in \citet{demets2021swir}, 163 older reversal picks carry Cande-derived cruise labels overlapping \citet{cande2010indian,cande2015swir} (25--28 picks per chron within 10\,m at C20o--C23o). Refitting raw unsmoothed Somalia--Antarctica picks directly across disjoint cruise-prefix halves A and B (153 cases, 13 origins, 3.1--15.2\,Myr leads) reverses whether four-stage averaging beats last-stage continuation when swapping halves: A$\to$B reduces mean error from $12.81$ to $6.40$\,km, whereas B$\to$A worsens it from $6.93$ to $7.73$\,km (persisting on 59 schedule-matched cases: $10.05\to 6.74$\,km vs.\ $6.85\to 7.86$\,km).
-
+High-resolution marine tables such as \citet{demets2021swir} also jointly invert fracture zones across all 44 chrons and apply two-sided noise smoothing, leaking younger constraints backward, while 163 older reversal picks carry Cande-derived cruise labels overlapping \citet{cande2010indian} and \citet{cande2015swir} (25--28 picks per chron within 10\,m at C20o--C23o). Refitting raw unsmoothed Somalia--Antarctica picks directly across disjoint cruise-prefix halves A and B (153 cases, 13 origins, 3.1--15.2\,Myr leads) reverses whether four-stage averaging beats last-stage continuation when swapping halves: A$\to$B cuts mean error from $12.81$ to $6.40$\,km, whereas B$\to$A worsens it from $6.93$ to $7.73$\,km (persisting on 59 schedule-matched cases: $10.05\to 6.74$\,km vs.\ $6.85\to 7.86$\,km). Finally, subduction removes closing ocean basins---leaving a global mean preserved seafloor age of $64.2$\,Myr \citep{seton2020seafloor}---while sediment burial obscures extinct axes \citep{macleod2017exridges}, systematically undersampling the ocean-closure transitions that separate future supercontinents.
